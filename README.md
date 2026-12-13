@@ -68,3 +68,14 @@ Keep the filesystem stable between validation and use. Path checks cannot preven
 | Delivery | GitHub Actions CI | Docker and CI templates, security playbook |
 
 [Get the Pro Kit for $15 once](https://rxlee3.gumroad.com/l/qbytca) if you need custom registry evaluation or a shareable HTML report. The download includes editable source, examples, tests and documentation. Pro is a separate package with its own policy format. Neither edition requires a subscription. See the [MIT license](LICENSE).
+
+## Related tools
+
+Other MIT cores:
+
+- [agent-eval-core](https://github.com/rxlee123/agent-eval-core)
+- [llm-cost-core](https://github.com/rxlee123/llm-cost-core)
+- [mcp-server-starter-core](https://github.com/rxlee123/mcp-server-starter-core)
+- [rag-eval-core](https://github.com/rxlee123/rag-eval-core)
+
+[Compare all five kits](https://rxlee123.github.io/) or [buy the Complete 5-in-1 Suite Bundle for $39](https://rxlee3.gumroad.com/l/qklfjg).
