@@ -69,6 +69,10 @@ Keep the filesystem stable between validation and use. Path checks cannot preven
 
 [Get the Pro Kit for $15 once](https://rxlee3.gumroad.com/l/qbytca) if you need custom registry evaluation or a shareable HTML report. The download includes editable source, examples, tests and documentation. Pro is a separate package with its own policy format. Neither edition requires a subscription. See the [MIT license](LICENSE).
 
+## Engineering Guide
+
+[Test an MCP read policy and response masking](docs/guides/mcp-guard-adversarial-testing.md)
+
 ## Related tools
 
 Other MIT cores:
