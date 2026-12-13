@@ -73,6 +73,20 @@ Keep the filesystem stable between validation and use. Path checks cannot preven
 
 [Test an MCP read policy and response masking](docs/guides/mcp-guard-adversarial-testing.md)
 
+## Try it without installing anything
+
+Try the same checks in your browser with the free [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
+
+## Run it as an MCP server
+
+The packaged stdio server [`mcp-guard-mcp-server`](https://github.com/rxlee123/mcp-guard-mcp-server) is published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.rxlee123/mcp-guard-mcp-server` and to GitHub Container Registry, so any MCP client can start it with:
+
+```sh
+docker run -i --rm ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.0
+```
+
+Point Claude Desktop, Cursor or another MCP client at that command, or copy the `mcpServers` snippet from the [servers section](https://rxlee123.github.io/#servers) of the storefront. Free tool coverage is the same as this core; the Pro kit adds the reporting layer.
+
 ## Related tools
 
 Other MIT cores:
@@ -83,3 +97,5 @@ Other MIT cores:
 - [rag-eval-core](https://github.com/rxlee123/rag-eval-core)
 
 [Compare all five kits](https://rxlee123.github.io/) or [buy the Complete 5-in-1 Suite Bundle for $39](https://rxlee3.gumroad.com/l/qklfjg).
+
+[Free browser tool](https://rxlee123.github.io/tools/mcp-schema-linter.html) · [All free tools](https://rxlee123.github.io/tools/) · [Fixed-scope RannyX Engineering Studio services](https://rxlee123.github.io/#services)
