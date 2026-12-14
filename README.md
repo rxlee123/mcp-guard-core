@@ -83,6 +83,8 @@ For a broader review of server controls, use the [MCP Server Security & Threat-M
 
 Check local tool descriptions with the [prompt injection and MCP tool poisoning smoke test](https://gist.github.com/rxlee123/c5d8839dae4f93d50e09e2a28606ee0e).
 
+Model the cost of repeated calls to an allowed tool in the [Agent Tool-Loop Budget Guard](https://rxlee123.github.io/tools/agent-tool-loop-budget-guard.html).
+
 Set spending limits for agent loops with [agent_loop_budget_guard.py](https://gist.github.com/rxlee123/fda7178725326624666e65be56c3cc01).
 
 ## Run it as an MCP server
