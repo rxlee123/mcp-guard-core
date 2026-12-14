@@ -81,6 +81,8 @@ For policy decisions, use the free interactive [MCP Guard Policy Simulator](http
 
 For a broader review of server controls, use the [MCP Server Security & Threat-Model Readiness Auditor](https://rxlee123.github.io/tools/mcp-security-auditor.html).
 
+Check local tool descriptions with the [prompt injection and MCP tool poisoning smoke test](https://gist.github.com/rxlee123/c5d8839dae4f93d50e09e2a28606ee0e).
+
 ## Run it as an MCP server
 
 The packaged stdio server [`mcp-guard-mcp-server`](https://github.com/rxlee123/mcp-guard-mcp-server) is published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.rxlee123/mcp-guard-mcp-server` and to GitHub Container Registry, so any MCP client can start it with:
