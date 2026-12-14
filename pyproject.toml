@@ -15,6 +15,11 @@ dependencies = []
 [project.optional-dependencies]
 test = ["pytest>=8"]
 
+[project.urls]
+Homepage = "https://github.com/rxlee123/mcp-guard-core"
+Repository = "https://github.com/rxlee123/mcp-guard-core"
+Documentation = "https://rxlee123.github.io/"
+
 [project.scripts]
 mcp-guard-core = "mcp_guard_core.cli:main"
 
