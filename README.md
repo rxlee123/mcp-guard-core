@@ -79,6 +79,8 @@ Try the same checks in your browser with the free [MCP Tool-Schema Contract Lint
 
 For policy decisions, use the free interactive [MCP Guard Policy Simulator](https://rxlee123.github.io/tools/mcp-guard-policy-simulator.html) — no install, upload, or account required.
 
+For a broader review of server controls, use the [MCP Server Security & Threat-Model Readiness Auditor](https://rxlee123.github.io/tools/mcp-security-auditor.html).
+
 ## Run it as an MCP server
 
 The packaged stdio server [`mcp-guard-mcp-server`](https://github.com/rxlee123/mcp-guard-mcp-server) is published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.rxlee123/mcp-guard-mcp-server` and to GitHub Container Registry, so any MCP client can start it with:
