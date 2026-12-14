@@ -77,6 +77,8 @@ Keep the filesystem stable between validation and use. Path checks cannot preven
 
 Try the same checks in your browser with the free [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
 
+For policy decisions, use the free interactive [MCP Guard Policy Simulator](https://rxlee123.github.io/tools/mcp-guard-policy-simulator.html) — no install, upload, or account required.
+
 ## Run it as an MCP server
 
 The packaged stdio server [`mcp-guard-mcp-server`](https://github.com/rxlee123/mcp-guard-mcp-server) is published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.rxlee123/mcp-guard-mcp-server` and to GitHub Container Registry, so any MCP client can start it with:
